@@ -71,7 +71,19 @@ cd recommender && pytest
 
 ---
 
-## 📸 Screenshots
-[NEED INFO: Screenshot of React frontend property search & filters]
-[NEED INFO: Screenshot of Buyer inquiry tracker & Agent lead management dashboard]
-[NEED INFO: Screenshot of Terminal showing passing Jest and Pytest test runs]
+## 📸 Application Screenshots & Workflows
+
+### 1. Smart Discovery & Faceted Property Search
+| AI-Driven Recommendations & Trending | Faceted Filters & Catalog Browse |
+| :---: | :---: |
+| ![AI Recommendations](docs/screenshots/ai-recommendations.jpg) | ![Browse Filters](docs/screenshots/browse-filters.jpg) |
+
+### 2. Buyer Inquiries & Collections
+| Tour Inquiries & Agent Status Tracking | Saved Properties / Favorites |
+| :---: | :---: |
+| ![Inquiry Tracker](docs/screenshots/inquiry-tracker.png) | ![Saved Properties](docs/screenshots/saved-properties.jpg) |
+
+### 3. Automated CI/CD Pipeline
+| GitHub Actions Multi-Job CI Pipeline (Jest & Pytest Passing) |
+| :---: |
+| ![CI Pipeline Passing](docs/screenshots/ci-pipeline-tests.jpg) |
